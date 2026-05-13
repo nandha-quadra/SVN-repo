@@ -5,3 +5,4 @@ public class PatientAPI
         return "Patient Details";
     }
 }
+Console.WriteLine("Login Module Added");
