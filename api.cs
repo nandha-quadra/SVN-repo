@@ -6,3 +6,7 @@ public class PatientAPI
     }
 }
 Console.WriteLine("Login Module Added");
+public string GetDoctor()
+{
+    return "Doctor Details";
+}
